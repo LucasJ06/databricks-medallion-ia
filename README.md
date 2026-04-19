@@ -35,7 +35,3 @@ Um script em Python utiliza a biblioteca `telebot` e o `SparkSession` para mante
 
 > **Nota de Segurança:** O token de acesso da API do Telegram foi omitido do código-fonte público por questões de segurança.
 
----
-
-## 📸 Demonstração
-*(Dica: Suba prints da tela do seu Databricks Genie respondendo com gráficos e do seu Bot no Telegram funcionando, e coloque os links das imagens aqui para ilustrar seu projeto!)*
